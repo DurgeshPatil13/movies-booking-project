@@ -1,5 +1,5 @@
 import { initialMovies, initialTheaters, initialUsers } from '../data/initialData.js';
-export { initialUsers };
+export { initialUsers }
 
 const STORAGE_KEYS = {
   MOVIES: 'imovies_movies_v1',
@@ -20,9 +20,8 @@ const safeParse = (key, fallback) => {
     console.warn(`[Storage] Failed to parse item for key "${key}":`, err);
     return fallback;
   }
-};
+}
 
-// Safe JSON stringify and write
 const safeSet = (key, value) => {
   try {
     localStorage.setItem(key, JSON.stringify(value));
