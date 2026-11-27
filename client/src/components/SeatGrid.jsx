@@ -20,7 +20,7 @@ const SeatGrid = ({
     }
     acc[seat.row].items.push(seat);
     return acc;
-  }, {});
+  }, {})
 
   const handleSeatClick = (seat) => {
     setWarningMsg(null);

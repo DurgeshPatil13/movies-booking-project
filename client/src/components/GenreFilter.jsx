@@ -33,7 +33,7 @@ const GenreFilter = ({ selectedGenre = "All", onSelectGenre }) => {
           >
             {genre}
           </Button>
-        );
+        )
       })}
     </div>
   );

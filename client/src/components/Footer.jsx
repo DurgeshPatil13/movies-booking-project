@@ -5,7 +5,7 @@ import { Film, Ticket, Heart, Shield, Database, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.jsx';
 
 const Footer = () => {
-  const { switchDemoAccount } = useAuth();
+  const { switchDemoAccount } = useAuth()
 
   return (
     <footer className="bg-black text-secondary border-top border-secondary-subtle pt-5 pb-4 mt-auto">
